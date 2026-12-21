@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qqppww2244.github.io/sanpeach/sitemap.xml
